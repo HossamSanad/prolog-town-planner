@@ -28,6 +28,10 @@ AS2          2340     10        301       0.3  lowest cost
 Times are from a single run and are only a rough guide.
 ```
 
+## Architecture
+
+![Two solvers: the Java search agent with GeneralSearch, the action model and two admissible heuristics, and the Prolog logic agent with kb.pl, LLAP.pl and goal/1](docs/architecture.drawio.svg)
+
 ## Logic agent in Prolog (course project 2)
 
 `LLAP.pl` describes the problem in situation calculus.
